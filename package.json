@@ -41,7 +41,7 @@
     "husky": "^9.0.0",
     "typescript": "^7.0.2",
     "vite": "^8.3.7",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.1"
   },
   "peerDependencies": {
     "react-dom": "^19.0.0",
